@@ -23,6 +23,8 @@ Gem::Specification.new do |s|
   s.executables = `git ls-files -- bin/*`.split("\n").map{ |f| File.basename(f) }
   s.require_paths = ["lib"]
   s.rdoc_options = ["--charset=UTF-8"]
+  s.add_runtime_dependency("base64")
+  s.add_runtime_dependency("securerandom")
   s.add_development_dependency("rake")
   s.add_development_dependency("ruby-saml")
   s.add_development_dependency("nokogiri")
